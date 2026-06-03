@@ -1,0 +1,14 @@
+.dash-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--dash-bg, #070b14);
+  color: var(--dash-text, #e8eef7);
+}
+
+.dash-layout__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}

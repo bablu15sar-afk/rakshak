@@ -1,0 +1,122 @@
+.dash-panel {
+  background: linear-gradient(145deg, rgba(18, 26, 43, 0.95) 0%, rgba(12, 18, 32, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 1.25rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-panel__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.dash-panel__title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #f0f6fc;
+}
+
+.dash-panel__meta {
+  font-size: 0.75rem;
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  color: #64748b;
+}
+
+.dash-panel__chart {
+  flex: 1;
+  min-height: 0;
+}
+
+.dash-panel__chart--pie {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.dash-tooltip {
+  padding: 0.625rem 0.875rem;
+  background: #121a2b;
+  border: 1px solid rgba(0, 188, 242, 0.35);
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.dash-tooltip__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dash-tooltip__row {
+  margin: 0.25rem 0 0;
+  font-size: 0.8125rem;
+  color: #e8eef7;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dash-tooltip__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dash-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.dash-legend__item {
+  display: grid;
+  grid-template-columns: 10px 1fr auto auto;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-size: 0.8125rem;
+}
+
+.dash-legend__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.dash-legend__name {
+  color: #94a3b8;
+}
+
+.dash-legend__value {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  color: #f0f6fc;
+  font-weight: 500;
+}
+
+.dash-legend__pct {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .dash-panel__chart--pie {
+    grid-template-columns: 1fr;
+  }
+}
