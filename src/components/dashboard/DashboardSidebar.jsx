@@ -18,9 +18,10 @@ const navItems = [
     ),
   },
   {
-    to: '/dashboard',
+    to: '/dashboard/threats',
     label: 'Threats',
-    disabled: true,
+  
+    
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
@@ -38,9 +39,9 @@ const navItems = [
     ),
   },
   {
-    to: '/dashboard',
+    to: '/dashboard/compliance',
     label: 'Compliance',
-    disabled: true,
+    
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
@@ -49,9 +50,9 @@ const navItems = [
     ),
   },
   {
-    to: '/dashboard',
+    to: '/dashboard/reports',
     label: 'Reports',
-    disabled: true,
+  
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M18 20V10M12 20V4M6 20v-6" />
